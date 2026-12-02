@@ -1,4 +1,3 @@
-# KelompokTempur
 # 🎓 Sistem Rekomendasi Dosen
 
 ## 📌 Deskripsi Proyek
@@ -98,19 +97,27 @@ Desain mencakup tampilan mobile dan desktop untuk memberikan gambaran pengalaman
 ```text
 Sistem-Rekomendasi-Dosen/
 │
-├── Authentication/
-│   ├── Login
-│   ├── Bantuan Akademik
-│   ├── Pemulihan Password
-│   └── Konfirmasi Pemulihan
+├── RPL/
+│   │
+│   ├── Account/
+│   │   └── Create Account.png
+│   │
+│   ├── Authentication/
+│   │   ├── Login.png
+│   │   ├── Bantuan Akademik.png
+│   │   ├── Pemulihan Password.png
+│   │   └── Konfirmasi Pemulihan.png
+│   │
+│   ├── Recommendation/
+│   │   ├── Cari Rekomendasi.png
+│   │   ├── Hasil Rekomendasi.png
+│   │   └── Filter Hasil.png
+│   │
+│   └── assets/
+│   │   ├── Login.png
+│   │   └── Gambar desain aplikasi.png
 │
-├── Account/
-│   └── Create Account
-│
-├── Recommendation/
-│   ├── Cari Rekomendasi Dosen
-│   ├── Hasil Rekomendasi
-│   └── Filter Hasil
+├── Gabungan_UseCase_Activity_Sequence_State_C...
 │
 └── README.md
 ```
@@ -127,6 +134,6 @@ Setiap anggota kelompok memiliki tanggung jawab pada bagian desain masing-masing
 
 ---
 
-**Dikembangkan oleh Kelompok 3**
+**Dikembangkan oleh Kelompok 9**
 
 © 2026 - Sistem Rekomendasi Dosen
